@@ -90,14 +90,6 @@ AWS 튜토리얼을 따라하는 것과, 베어메탈 서버에 Kubernetes를 �
 
 ---
 
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=wlals2&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=70a5fd&icon_color=bf91f3&text_color=38bdae)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=wlals2&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=70a5fd&text_color=38bdae)
-
----
-
 ## Current Focus
 
 - Homelab K8s 클러스터 무중단 운영 (54일째)
