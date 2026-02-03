@@ -13,30 +13,30 @@ AWS 튜토리얼을 따라하는 것과, 베어메탈 서버에 Kubernetes를 �
 
 ---
 
-## 🚀 What I Do
+## What I Do
 
-🏠 **Homelab Kubernetes 클러스터 운영**
+**Homelab Kubernetes 클러스터 운영**
 - 베어메탈 3노드 클러스터 직접 구축
 - 54일 무중단 운영 (99.9% Uptime)
 - Cilium + Istio Service Mesh
 - GitOps 자동 배포 (ArgoCD)
 
-☁️ **Cloud Infrastructure**
+**Cloud Infrastructure**
 - AWS EKS Multi-AZ (99.9% SLA)
 - Terraform IaC (40+ 리소스 관리)
 - Jenkins + ArgoCD CI/CD 파이프라인
 - Full-Stack Observability
 
-🛡️ **Deep Dive Troubleshooting**
+**Deep Dive Troubleshooting**
 - Cilium vs Istio 계층 분리 (L3/L4 vs L7)
 - MySQL + Envoy Proxy 충돌 해결
 - NetworkPolicy 디버깅
 
 ---
 
-## 📝 Blog: [blog.jiminhome.shop](https://blog.jiminhome.shop)
+## Blog: [blog.jiminhome.shop](https://blog.jiminhome.shop)
 
-실패와 해결 과정을 기록합니다. "튜토리얼 따라하기"가 아닌, **실제 운영 경험**을 공유합니다.
+실패와 해결 과정을 기록합니다. "튜토리얼 따라하기"가 아닌, 실제 운영 경험을 공유합니다.
 
 > "Kubernetes 책을 10권 읽는 것보다,
 > 직접 클러스터를 구축하고 3일간 안 되는 네트워크를 디버깅하는 것이
@@ -44,31 +44,25 @@ AWS 튜토리얼을 따라하는 것과, 베어메탈 서버에 Kubernetes를 �
 
 이 블로그는 그런 경험을 기록하고, 같은 문제로 고민하는 누군가에게 도움이 되기를 바라며 운영합니다.
 
-### 대표 포스트
+### 주요 프로젝트
 
-**[Deep Dive: Cilium vs Istio 계층 분리 여정](https://blog.jiminhome.shop/study/layer-separation/)**
-- 문제: blog.jiminhome.shop 사이트 다운
-- 원인: Cilium NetworkPolicy L7 오버엔지니어링
-- 해결: L3/L4(Cilium)와 L7(Istio) 역할 분리
-- 배운 것: "Right Tool for the Right Job"
+**[AWS EKS 3-Tier + Multi-Cloud DR](https://blog.jiminhome.shop/projects/bespin-project/)**
+- AWS EKS 기반 3-Tier 아키텍처 구축
+- Azure를 활용한 Multi-Cloud DR 환경 구현
+- Route53 DNS Failover, CloudFront Origin Group
+- Terraform IaC, Jenkins + ArgoCD CI/CD
+- 99.9% 가용성 달성
 
-**[MySQL + Istio Sidecar 충돌 해결기](https://blog.jiminhome.shop/study/mysql-istio/)**
-- 문제: JDBC 연결 timeout
-- 원인: Envoy Proxy가 MySQL 프로토콜 파싱 실패
-- 해결: MySQL Pod sidecar 제외
-- 배운 것: Service Mesh ≠ 만능 해결책
-
-**[홈서버 54일 무중단 운영기](https://blog.jiminhome.shop/projects/homelab/)**
-- 도전: 베어메탈 K8s로 99.9% Uptime 달성
-- 문제: 정전, 네트워크 끊김, 디스크 고장
-- 해결: UPS, Longhorn 3-replica, ArgoCD selfHeal
-- 배운 것: 클라우드 SLA의 소중함
-
-👉 **Hosted on Homelab Kubernetes** - 블로그 자체가 인프라 증명
+**Homelab Kubernetes 클러스터**
+- 베어메탈 3노드 클러스터 (54일 무중단)
+- Cilium CNI, Istio Service Mesh
+- Longhorn 분산 스토리지, Falco 보안
+- Prometheus + Loki + Grafana 모니터링
+- 이 블로그가 바로 이 클러스터에서 운영됩니다
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Infrastructure as Code
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
@@ -96,7 +90,7 @@ AWS 튜토리얼을 따라하는 것과, 베어메탈 서버에 Kubernetes를 �
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=wlals2&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=70a5fd&icon_color=bf91f3&text_color=38bdae)
 
@@ -104,21 +98,21 @@ AWS 튜토리얼을 따라하는 것과, 베어메탈 서버에 Kubernetes를 �
 
 ---
 
-## 🎯 Current Focus
+## Current Focus
 
-- 🔥 Homelab K8s 클러스터 무중단 운영 (54일째)
-- 📊 Full-Stack Observability (Prometheus + Loki + Jaeger)
-- 🛡️ Service Mesh 운영 (Cilium + Istio)
-- 📚 Kafka Event-Driven Architecture 학습
+- Homelab K8s 클러스터 무중단 운영 (54일째)
+- Full-Stack Observability (Prometheus + Loki + Jaeger)
+- Service Mesh 운영 (Cilium + Istio)
+- Kafka Event-Driven Architecture 학습
 
 ---
 
-## 📫 Contact
+## Contact
 
-- 📧 **Email**: wlals2@naver.com
-- 💼 **Blog**: [blog.jiminhome.shop](https://blog.jiminhome.shop)
-- 🏠 **Homelab**: [아키텍처 문서](https://blog.jiminhome.shop/architecture/)
-- 📚 **Docs**: [GitHub Docs](https://github.com/wlals2/blogsite/tree/main/docs)
+- Email: wlals2@naver.com
+- Blog: [blog.jiminhome.shop](https://blog.jiminhome.shop)
+- Homelab: [아키텍처 문서](https://blog.jiminhome.shop/architecture/)
+- Docs: [GitHub Docs](https://github.com/wlals2/blogsite/tree/main/docs)
 
 ---
 
